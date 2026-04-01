@@ -1,0 +1,36 @@
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* Centre les cartes sur la page */
+  gap: 30px; /* Espace entre les cartes */
+  margin: 50px 0;
+}
+
+.card {
+  flex: 0 1 300px; /* Largeur fixe pour un bel alignement */
+  background: white;
+  padding: 0; /* On enlève le padding pour que l'image touche les bords */
+  border-radius: 12px;
+  overflow: hidden; /* Pour que l'image suive l'arrondi de la carte */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  text-align: center; /* Centre le titre sous l'image */
+}
+
+.card:hover {
+  transform: translateY(-10px); /* Petit saut au survol */
+  box-shadow: 0 15px 35px rgba(58, 134, 255, 0.2);
+}
+
+.card img {
+  width: 100%; /* L'image prend toute la largeur de la carte */
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h3 {
+  padding: 20px;
+  margin: 0;
+  font-size: 22px;
+  color: #0A1F44;
+}

@@ -1,0 +1,16 @@
+.btn-blue {
+  background-color: #3A86FF; /* Ton bleu moderne */
+  padding: 16px 36px;
+  border-radius: 4px;
+  color: white;
+  font-weight: bold;
+  display: inline-block;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(58, 134, 255, 0.3);
+}
+
+.btn-blue:hover {
+  background-color: #FF9F1C; /* Ton orange accent au survol */
+  transform: translateY(-2px);
+  color: white;
+}
